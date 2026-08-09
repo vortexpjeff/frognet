@@ -1,0 +1,90 @@
+{
+  "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+  "class_name": "frog_present",
+  "feature_dimension": 1536,
+  "model_slug": "frognet-dev4-field-probe",
+  "schema_version": 1,
+  "sets": {
+    "inaturalist_cat": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "7f8557aa91b0963e61dfdd494fdc46ab3dbdabe20630eaa8bc373fe97c9b9d92",
+      "max": 0.23434735142598606,
+      "median": 0.0009381503800955197,
+      "min": 1.1795239326411761e-05,
+      "p95": 0.02038555521897431,
+      "rows": 26
+    },
+    "inaturalist_chicken": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "807d4b8df8ecd9c7e68bec45213e56d30902879c5283a6092e38df5c270e9332",
+      "max": 0.439614789973459,
+      "median": 0.0015607625150848934,
+      "min": 5.864780390532842e-06,
+      "p95": 0.05733348931104985,
+      "rows": 42
+    },
+    "inaturalist_dog": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "fc4c0b2006b76c9383c7a53130967ccf5078b989f7d8df85bc09e3b7c3a8537a",
+      "max": 0.9216794406626033,
+      "median": 0.0022374003062294425,
+      "min": 3.2363645455544246e-05,
+      "p95": 0.4537634099492356,
+      "rows": 26
+    },
+    "laying_hen_controls": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "52b9facb7112002db286c21a1fde0e02c925a441ed696d0d43b8f480b249c26e",
+      "max": 0.030695746126640343,
+      "median": 8.34563964853108e-05,
+      "min": 4.170895279331185e-06,
+      "p95": 0.007195590506629179,
+      "rows": 96
+    },
+    "oxfordshire_locked_insect": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "ed16005dc683d18be5a09cd710f20bcb26665a4a29c5b5ed3385b67f8d606466",
+      "max": 0.04161239842678496,
+      "median": 0.00014755421760170837,
+      "min": 7.697746554147972e-07,
+      "p95": 0.0017839510434827883,
+      "rows": 591
+    },
+    "private_local_frog": {
+      "activation_rate": 0.9579510703363915,
+      "activations_at_0_95": 1253,
+      "embeddings_sha256": "b3a445fed48b81338a98ebd7d1df4be1f38fc49c2457e466afa9c2a93d9217a2",
+      "max": 0.9999946643157234,
+      "median": 0.9998279569236164,
+      "min": 2.569894752283281e-05,
+      "p95": 0.9999645231882309,
+      "rows": 1308
+    },
+    "regional_inaturalist_frog": {
+      "activation_rate": 0.828125,
+      "activations_at_0_95": 106,
+      "embeddings_sha256": "5fb0c28ccf4d149894485fb49c14f7b651b113c47afc68fd39905b858ee0b68a",
+      "max": 0.9999794995068069,
+      "median": 0.9943057900233178,
+      "min": 0.007883247141153401,
+      "p95": 0.9999023200396107,
+      "rows": 128
+    },
+    "smartears_chicken": {
+      "activation_rate": 0.0,
+      "activations_at_0_95": 0,
+      "embeddings_sha256": "1d5cb5f316df2448d728eae16619d3aa1d3daf42d3ed3ba0009268436b3c5c0e",
+      "max": 0.44585245049906974,
+      "median": 0.00018795826473762506,
+      "min": 1.7992837457388053e-06,
+      "p95": 0.0047908916927378005,
+      "rows": 3000
+    }
+  },
+  "threshold": 0.95
+}

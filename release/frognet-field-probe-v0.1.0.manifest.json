@@ -1,0 +1,40 @@
+{
+  "canonical_release_tag": "frognet-research-0.1.0-perch2",
+  "canonical_repository": "https://github.com/vortexpjeff/frognet",
+  "created_at": "2026-07-22T21:41:10-04:00",
+  "historical_combined_release_tag": "frognet-field-probe-v0.1.0",
+  "historical_combined_repository": "https://github.com/vortexpjeff/insectnet",
+  "historical_combined_source_commit": "55d42a8c96584e09504b9b61127b0dd9e069cdfc",
+  "model": {
+    "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+    "class_name": "frog_present",
+    "feature_dimension": 1536,
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "slug": "frognet-dev4-field-probe",
+    "source_artifact_sha256": "7d4b706163addae41008d7685945678082562c213f02e0f3bee289a9fcbd2a39",
+    "threshold": 0.95,
+    "training_dataset_hash": "9e086599c55dd698f60bb43ac18944ef602b8ebd5decc091e48dea5588bba245"
+  },
+  "release_kind": "public_prerelease_noncommercial_research_field_probe",
+  "rights": {
+    "coordinates_included": false,
+    "private_paths_included": false,
+    "rights_lanes": {
+      "core_releasable_windows": 4197,
+      "private_diagnostic_only_windows": 1308,
+      "research_noncommercial_windows": 2000
+    },
+    "training_audio_included": false,
+    "use_notice": "noncommercial research and field evaluation prerelease"
+  },
+  "schema_version": 1,
+  "smoke_summary": {
+    "confound_activations": 0,
+    "confound_windows": 3781,
+    "highest_confound_score": 0.9216794406626033,
+    "local_frog_activations": 1253,
+    "local_frog_windows": 1308,
+    "regional_frog_activations": 106,
+    "regional_frog_windows": 128
+  }
+}

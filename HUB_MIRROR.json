@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "hub_repository": "TheVortexProject/frognet-research-0.1.0-perch2",
+  "hub_commit": "e84e633af86b16567082eb99e01db07ca9db77a6",
+  "verified_bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+  "hub_readme_sha256": "4c65cb367b99e5a4a1ed5e0a08f0355b3656092bd8991fd9ee2df9a46b3da557",
+  "verification": "unauthenticated full-byte round trip"
+}

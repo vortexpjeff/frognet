@@ -1,0 +1,17 @@
+{
+  "bundle_files_are_byte_identical_to_upstream_archive": true,
+  "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+  "canonical_repository": "https://github.com/vortexpjeff/frognet",
+  "canonical_tag": "frognet-research-0.1.0-perch2",
+  "historical_combined_repository": "https://github.com/vortexpjeff/insectnet",
+  "historical_combined_source_archived": true,
+  "historical_combined_source_commit": "55d42a8c96584e09504b9b61127b0dd9e069cdfc",
+  "historical_combined_tag": "frognet-field-probe-v0.1.0",
+  "historical_combined_tag_source": "https://github.com/vortexpjeff/insectnet/tree/frognet-field-probe-v0.1.0",
+  "hub_package_kind": "public_safe_bundle_mirror",
+  "hub_repository": "TheVortexProject/frognet-research-0.1.0-perch2",
+  "model_bytes_changed": false,
+  "outer_archive_redistributed": false,
+  "schema_version": 1,
+  "source_archive_sha256": "bc82746ca83b305591073d1aeba8a4598e9860953d9a451d087695ac927d29e1"
+}

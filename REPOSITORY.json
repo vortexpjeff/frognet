@@ -1,0 +1,12 @@
+{
+  "active_release": "frognet-research-0.1.0-perch2",
+  "birdnet_relationship": "separate_not_feature_source",
+  "canonical_hugging_face_repository": "TheVortexProject/frognet-research-0.1.0-perch2",
+  "canonical_repository": "https://github.com/vortexpjeff/frognet",
+  "feature_backbone": "Google Perch 2",
+  "feature_dimension": 1536,
+  "field_runtime_relationship": "independent_head_in_shared_perch2_listener",
+  "historical_releases": [],
+  "model_family": "FrogNet",
+  "schema_version": 1
+}
