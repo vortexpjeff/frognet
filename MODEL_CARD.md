@@ -94,6 +94,10 @@ The root inventory covers every public payload file except itself, including the
 - Existing recordings were not automatically backfilled when the field probe was installed.
 - The score is suitable for ranking and review triage, not unattended ecological counts.
 
+## Training source attribution
+
+Ross-308 source attribution: Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record; DOI `10.34810/DATA3437`.
+
 ## Rights and provenance
 
 The training matrix used three rights lanes: private diagnostic material, permissively licensed public material, and research/noncommercial material derived from ESC-50. Because noncommercial source material contributed to training, this prerelease is distributed under CC BY-NC-SA 4.0 for noncommercial research and field evaluation, subject to upstream terms.
