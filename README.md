@@ -47,6 +47,23 @@ The Hub package exposes the exact checked JSON/NPZ bundle from that release rath
 
 The Perch weights are not included. FrogNet cannot score raw waveforms by itself.
 
+## Training sources
+
+The retained dev4 training corpus has 7,505 five-second windows across 5,238 recordings and 1,999 groups. No group or recording crosses the train/validation/test partitions.
+
+| Source lane | Rows | Frog present | Declared negative | Unknown | Recordings | Groups | Rights lane |
+|---|---:|---:|---:|---:|---:|---:|---|
+| esc50 | 2,000 | 40 | 1,960 | 0 | 2,000 | 1,524 | `research_noncommercial`: 2,000 |
+| regional-inat | 128 | 128 | 0 | 0 | 128 | 28 | `core_releasable`: 128 |
+| insectset-negatives | 2,096 | 0 | 2,096 | 0 | 2,096 | 334 | `core_releasable`: 2,096 |
+| oxfordshire-negatives | 1,656 | 0 | 1,656 | 0 | 552 | 76 | `core_releasable`: 1,656 |
+| ross308-negatives | 317 | 0 | 317 | 0 | 26 | 14 | `core_releasable`: 317 |
+| local-frog | 1,308 | 1,257 | 0 | 51 | 436 | 23 | `private_diagnostic_only`: 1,308 |
+
+`local-frog` rows are private diagnostic windows screened with Perch; the 51 unknown-label windows are not counted as negatives. Public negative lanes carry source-taxon, site-annotation, or controlled-recording weak-absence authorities, not expert frog-absence truth. Train/validation/test totals are 6,020 / 815 / 670 windows; rights lanes total 4,197 core-releasable, 1,308 private-diagnostic-only, and 2,000 research-noncommercial windows.
+
+The exact private training manifest is not redistributed. Its file-level byte hash is `training_manifest_jsonl_sha256 = b65fc499de40c58b8f85e9274a620a9e8e446ad501a7eaacd024d1e77024c90e`; the logical dataset hash is `9e086599c55dd698f60bb43ac18944ef602b8ebd5decc091e48dea5588bba245`; the source artifact SHA-256 is `7d4b706163addae41008d7685945678082562c213f02e0f3bee289a9fcbd2a39`. The bundle's historical `training_manifest_hash` key contains the logical dataset hash. The dev4 training run recorded a dirty Git worktree at commit `6b4dd53d5bf1d9810f5c824cd333ad7c6c111f40` with three untracked corpus files; exact artifact and manifest hashes survive, but that commit alone does not reconstruct the trainer source state.
+
 ## Locked field-probe evidence
 
 At threshold `0.95`:
@@ -119,3 +136,10 @@ raw_score, review_score = score_embedding(bundle, perch2_embedding)
 ```
 
 The input is one finite 1,536-dimensional Perch 2 embedding. Do not feed BirdNET logits or waveforms directly into this head.
+
+## Continuous field activation telemetry (aggregate)
+
+Snapshot generated `2026-12-16T04:48:44.870214+00:00`; machine-readable excerpt: `release/continuous-activation-report.json`; cross-model report: https://huggingface.co/datasets/TheVortexProject/bioacoustics-public-benchmark
+- **frognet-dev4-field-probe** — field ledger: 969.517 h observed, 12.794 threshold-crossing windows/h (threshold 0.95), 1.389 merged events/h; 1-in-240 random controls: 907 controls/3.7792 h, 64 crossing windows (16.935 /h); decision-form absent candidates: 1.6583 h, 30.754 crossing items/h (archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR).
+
+Field-ledger activation load is unlabelled operational workload, not a false-positive rate. Random controls are an unbiased 1-in-240 activation sample, not confirmed false positives. Decision-form absent candidates are a candidate-enriched convenience sample; non-target/pre-filled absences may not be independently adjudicated, and this is not continuous-soundscape FPR. Scores are uncalibrated ranking evidence, not probabilities or occurrence claims.
