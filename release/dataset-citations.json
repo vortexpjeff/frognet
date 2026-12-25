@@ -101,6 +101,16 @@
       "rights_lane": "private_local_research",
       "rows_in_training": 5676,
       "note": "1,244 base local development positives + 1,575 archive frog positives + 705 archive frog-absent insect-present negatives + 2,152 archive other frog-absent negatives. No audio, coordinates, private paths, or private observation locations are published."
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "role": "External frozen feature backbone; weights are not included in this release.",
+      "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+      "license": "Not redistributed; see upstream Google Research model terms",
+      "url": "https://arxiv.org/abs/2508.04665",
+      "rights_lane": "external_dependency_not_redistributed",
+      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
     }
   ]
 }

@@ -60,9 +60,9 @@ def test_repository_boundary_and_cards() -> None:
     assert metadata['feature_dimension'] == 1536
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
     assert mirror['hub_repository'] == 'TheVortexProject/frognet-research-0.2.0-perch2'
-    assert mirror['hub_commit'] == 'b7c7c515a79061af57ba18c8d95d05a773441ace'
+    assert mirror['hub_commit'] == 'cdc43b8fcb3e99133d2bdf5444ef138540139845'
     assert mirror['verified_bundle_id'] == 'ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28'
-    assert mirror['hub_readme_sha256'] == '26cdaf723cad85722790e598e90217f97b79fb4edc806de1162d5ce69f2b59c6'
+    assert mirror['hub_readme_sha256'] == 'abcd29ef8e927999782f76d3e3fbb0c01fbc35ffc9c059fd8b801380d26be000'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']
     assert (ROOT / 'README.md').read_bytes() == (ROOT / 'MODEL_CARD.md').read_bytes()
     text = '\n'.join(

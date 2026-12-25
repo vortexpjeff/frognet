@@ -196,6 +196,7 @@ No source audio is redistributed. No coordinates, private paths, uploader identi
 - **Ross-308 broiler vocalization dataset** — Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437 License: CC BY 4.0.
 - **Vocalization Patterns in Laying Hens** — Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023 License: CC BY 4.0.
 - **Private local acoustic research collection; location withheld** — The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed local acoustic curation decisions; audio and exact local manifests are not redistributed. License: Private local research material; no redistribution.
+- **Perch 2.0 frozen feature backbone** — van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665 License: Not redistributed; see upstream Google Research model terms.
 
 Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
