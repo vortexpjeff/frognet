@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "release_id": "frognet-research-0.2.0-perch2",
+  "note": "Dataset-level citation ledger for FrogNet Research 0.2.0. Roles describe training or evaluation use; public source labels are weak-absence authorities, not local human review.",
+  "sources": [
+    {
+      "id": "esc50",
+      "name": "ESC-50",
+      "role": "Environmental/animal-sound negatives (1,402) and frog-positive training clips (32); official folds and source-file groups preserved.",
+      "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390",
+      "doi": "10.1145/2733373.2806390",
+      "license": "CC BY-NC 3.0",
+      "url": "https://github.com/karolpiczak/ESC-50",
+      "rights_lane": "research_noncommercial",
+      "rows_in_training": 1434
+    },
+    {
+      "id": "regional-inaturalist-anura",
+      "name": "iNaturalist regional Anura benchmark snapshot",
+      "role": "Permissively licensed regional frog positives for training (73) and held-out regional validation/test evaluation.",
+      "citation": "iNaturalist contributors (2026). Research-grade Anura observation sound media accessed through the iNaturalist API; regional benchmark snapshot 2026-07-22. Per-sound-object licenses: CC0 or CC BY only.",
+      "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+      "url": "https://www.inaturalist.org",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 73
+    },
+    {
+      "id": "global-inaturalist-anura",
+      "name": "iNaturalist global Anura training tranche (2026-12-25)",
+      "role": "Global species-balanced frog positives: 240 training clips from 120 species; 60 validation clips from 30 held-out species used only for evaluation.",
+      "citation": "iNaturalist contributors (2026). Research-grade Anura observation sound media accessed through the iNaturalist API; global species-balanced tranche snapshot 2026-12-25. Per-sound-object licenses: CC0 or CC BY only; per-record attribution retained in the private acquisition ledger.",
+      "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+      "url": "https://www.inaturalist.org",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 240,
+      "notes": "Species-disjoint split: training species and held-out validation species are disjoint; no source audio is redistributed."
+    },
+    {
+      "id": "insectset459",
+      "name": "InsectSet459",
+      "role": "Insect/background audio negatives; source-taxon weak frog-absence authority.",
+      "citation": "Faiß, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+      "doi": "10.5281/zenodo.18554693",
+      "license": "CC BY 4.0; source items CC0–CC BY",
+      "url": "https://doi.org/10.5281/zenodo.18554693",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 1441
+    },
+    {
+      "id": "oxfordshire-pam",
+      "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+      "role": "Field-soundscape audio negatives; locked test sites retained as an external negative challenge.",
+      "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+      "doi": "10.5281/zenodo.20625750",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.20625750",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 1656
+    },
+    {
+      "id": "smartears",
+      "name": "SmartEars poultry respiratory dataset",
+      "role": "Chicken-bearing and no-chicken farm-audio negatives; controlled recording context.",
+      "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+      "doi": "10.17632/dy6gtvt4mk.2",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 2028
+    },
+    {
+      "id": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+      "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+      "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+      "doi": "10.34810/DATA3437",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.34810/DATA3437",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 150
+    },
+    {
+      "id": "laying-hen",
+      "name": "Vocalization Patterns in Laying Hens",
+      "role": "Laying-hen control audio negatives; experimental stress-context labels are provenance only, not FrogNet targets.",
+      "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+      "doi": "10.5281/zenodo.10433023",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.10433023",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 96
+    },
+    {
+      "id": "private-local-research",
+      "name": "Private local acoustic research collection; location withheld",
+      "role": "Local development positives, archive frog positives, and human-reviewed frog-absent insect-present and other negatives; local date-grouped OOF benchmark.",
+      "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed local acoustic curation decisions; audio and exact local manifests are not redistributed.",
+      "license": "Private local research material; no redistribution",
+      "url": null,
+      "rights_lane": "private_local_research",
+      "rows_in_training": 5676,
+      "note": "1,244 base local development positives + 1,575 archive frog positives + 705 archive frog-absent insect-present negatives + 2,152 archive other frog-absent negatives. No audio, coordinates, private paths, or private observation locations are published."
+    }
+  ]
+}

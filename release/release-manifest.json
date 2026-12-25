@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "release_id": "frognet-research-0.2.0-perch2",
+  "release_kind": "public_noncommercial_research_candidate_not_deployed",
+  "source_repository": "https://github.com/vortexpjeff/frognet",
+  "hub_repository": "TheVortexProject/frognet-research-0.2.0-perch2",
+  "created_at": "2026-12-25T18:32:38Z",
+  "custody": {
+    "coordinates_included": false,
+    "private_paths_included": false,
+    "source_audio_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false,
+    "exact_training_manifest_public": false,
+    "note": "Exact public JSON/NPZ bundle, sanitized training/evaluation summaries, and dataset-level citations are published; private audio, private manifests, and joblib remain private."
+  },
+  "model": {
+    "bundle_id": "ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28",
+    "class_name": "frog_present",
+    "feature_dimension": 1536,
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "runtime_slug": "frognet-dev5-field-probe",
+    "selected_threshold": 0.9,
+    "threshold_status": "selected for spring 2027 field evaluation; provisional; not calibrated",
+    "deployment_status": "not deployed",
+    "live_listener_relationship": "FrogNet inactive; live listener remains pignet-v4-field-probe",
+    "source_artifact_sha256": "ca53c5369a31f31bf642fc30a9bf1a450ae9157d4df253b0803b12f685a7318e",
+    "training_manifest_hash_logical": "frognet-0.2.0-candidate-20261225",
+    "bundle_weights_sha256": "3988dfcf1f7db8b8f68a79a35710951b555549f5c6fea15f7304b9e71a2cc4b1",
+    "bundle_model_json_sha256": "e21ba151bc82e18fc84ec8044dc9f37d4262731517b636556f1085cc27769be3"
+  },
+  "previous_release": {
+    "release_id": "frognet-research-0.1.0-perch2",
+    "runtime_slug": "frognet-dev4-field-probe",
+    "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+    "threshold": 0.95,
+    "status": "historical"
+  },
+  "rights": {
+    "license": "CC BY-NC-SA 4.0",
+    "training_audio_redistributed": false,
+    "perch_weights_included": false,
+    "rights_lane_counts": {
+      "research_noncommercial": 1434,
+      "core_releasable": 5684,
+      "private_local_research": 5676
+    }
+  },
+  "benchmark_summary": {
+    "local_oof_at_0.90": {
+      "precision": 0.9823759791122716,
+      "recall": 0.9555555555555556,
+      "fpr": 0.009450472523626182,
+      "fp": 27,
+      "fn": 70,
+      "n": 4432
+    },
+    "local_insect_only_fpr_at_0.90": 0.012219959266802444,
+    "global_species_heldout_recall_at_0.90": 0.6666666666666666,
+    "regional_test_recall_at_0.90": 0.8723404255319149
+  }
+}

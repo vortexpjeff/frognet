@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "hub_repository": "TheVortexProject/frognet-research-0.1.0-perch2",
-  "hub_commit": "da895054b65a5de41b6642dc840ee5447496ee8b",
-  "verified_bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
-  "hub_readme_sha256": "a24b565f54ae980fa65fdfed91567a91422338df543ac9f7242ef2377bd38d06",
-  "verification": "unauthenticated public full-byte round trip after continuous-telemetry and provenance update"
+  "hub_repository": "TheVortexProject/frognet-research-0.2.0-perch2",
+  "hub_commit": "b7c7c515a79061af57ba18c8d95d05a773441ace",
+  "verified_bundle_id": "ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28",
+  "hub_readme_sha256": "26cdaf723cad85722790e598e90217f97b79fb4edc806de1162d5ce69f2b59c6",
+  "verification": "unauthenticated public full-byte round trip after FrogNet 0.2.0 upload; threshold 0.90; not deployed"
 }

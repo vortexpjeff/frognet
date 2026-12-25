@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "release_id": "frognet-research-0.2.0-perch2",
+  "status": "benchmark evidence at selected operating threshold 0.90; not a calibrated field accuracy estimate",
+  "selected_threshold": 0.9,
+  "local_date_grouped_oof": {
+    "n": 4432,
+    "positive": 1575,
+    "negative": 2857,
+    "folds": 5,
+    "grouping": "capture_date",
+    "average_precision": 0.9943678666172502,
+    "roc_auc": 0.9969720708257634,
+    "threshold_0.9": {
+      "tp": 1505,
+      "fn": 70,
+      "fp": 27,
+      "tn": 2830,
+      "precision": 0.9823759791122716,
+      "recall": 0.9555555555555556,
+      "fpr": 0.009450472523626182,
+      "f1": 0.9687801738010944
+    },
+    "threshold_0.8_reference": {
+      "tp": 1531,
+      "fn": 44,
+      "fp": 32,
+      "tn": 2825,
+      "precision": 0.9795265515035189,
+      "recall": 0.9720634920634921,
+      "fpr": 0.0112005600280014,
+      "f1": 0.9757807520713832
+    },
+    "categories_at_0.9": {
+      "frog_present_insect_present": {
+        "n": 718,
+        "tp": 699,
+        "fn": 19,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.9735376044568245,
+        "fpr": null,
+        "f1": 0.986591390261115
+      },
+      "frog_present_no_insect": {
+        "n": 857,
+        "tp": 806,
+        "fn": 51,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.94049008168028,
+        "fpr": null,
+        "f1": 0.9693325315694529
+      },
+      "frog_absent_insect_only": {
+        "n": 491,
+        "tp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tn": 485,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.012219959266802444,
+        "f1": null
+      },
+      "frog_absent_insect_plus_other": {
+        "n": 214,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 214,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "frog_absent_other": {
+        "n": 2152,
+        "tp": 0,
+        "fn": 0,
+        "fp": 21,
+        "tn": 2131,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.009758364312267658,
+        "f1": null
+      }
+    },
+    "prior_dev4_0.95": {
+      "tp": 1548,
+      "fn": 27,
+      "fp": 51,
+      "tn": 2806,
+      "precision": 0.9681050656660413,
+      "recall": 0.9828571428571429,
+      "fpr": 0.017850892544627232,
+      "f1": 0.9754253308128544
+    }
+  },
+  "open_lanes": {
+    "global_species_heldout": {
+      "n": 120,
+      "positive": 120,
+      "threshold_0.9": {
+        "tp": 80,
+        "fn": 40,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "fpr": null,
+        "f1": 0.8
+      },
+      "prior_dev4_0.95": {
+        "tp": 17,
+        "fn": 103,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.14166666666666666,
+        "fpr": null,
+        "f1": 0.24817518248175183
+      }
+    },
+    "regional_test": {
+      "n": 47,
+      "positive": 47,
+      "threshold_0.9": {
+        "tp": 41,
+        "fn": 6,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.8723404255319149,
+        "fpr": null,
+        "f1": 0.9318181818181819
+      },
+      "prior_dev4_0.95": {
+        "tp": 38,
+        "fn": 9,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.8085106382978723,
+        "fpr": null,
+        "f1": 0.8941176470588235
+      }
+    },
+    "regional_val": {
+      "n": 8,
+      "positive": 8,
+      "threshold_0.9": {
+        "tp": 8,
+        "fn": 0,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "f1": 1.0
+      },
+      "prior_dev4_0.95": {
+        "tp": 6,
+        "fn": 2,
+        "fp": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.75,
+        "fpr": null,
+        "f1": 0.8571428571428571
+      }
+    },
+    "esc50_val": {
+      "n": 277,
+      "positive": 5,
+      "threshold_0.9": {
+        "tp": 5,
+        "fn": 0,
+        "fp": 1,
+        "tn": 271,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "fpr": 0.003676470588235294,
+        "f1": 0.9090909090909091
+      },
+      "prior_dev4_0.95": {
+        "tp": 2,
+        "fn": 3,
+        "fp": 0,
+        "tn": 272,
+        "precision": 1.0,
+        "recall": 0.4,
+        "fpr": 0.0,
+        "f1": 0.5714285714285715
+      }
+    },
+    "esc50_test": {
+      "n": 289,
+      "positive": 3,
+      "threshold_0.9": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 286,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "f1": 1.0
+      },
+      "prior_dev4_0.95": {
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "tn": 286,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "f1": 1.0
+      }
+    },
+    "insectset_val": {
+      "n": 419,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 4,
+        "tn": 415,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.00954653937947494,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 419,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "insectset_test": {
+      "n": 236,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 2,
+        "tn": 234,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.00847457627118644,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 236,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "oxford_locked": {
+      "n": 591,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 591,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 591,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "smartears_val": {
+      "n": 470,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 470,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 470,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "smartears_test": {
+      "n": 502,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 502,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 502,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "ross_val": {
+      "n": 93,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 93,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 93,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "ross_test": {
+      "n": 74,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 74,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 74,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "new_open_insect_val": {
+      "n": 60,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 60,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 60,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "fsd50k_val": {
+      "n": 87,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 87,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 87,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    },
+    "fsd50k_test": {
+      "n": 125,
+      "positive": 0,
+      "threshold_0.9": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 125,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      },
+      "prior_dev4_0.95": {
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 125,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "f1": null
+      }
+    }
+  },
+  "threshold_note": "0.90 selected from local/OOF and open-lane threshold sweep; higher thresholds reduce some false positives but materially reduce local and global frog recall. This is not a prospective field validation.",
+  "notes": "Local OOF labels are candidate/human-reviewed and not a random field sample; global species holdout has only two clips per species; iNaturalist labels are weak source-taxon labels; public lanes are challenge diagnostics, not field FPR."
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "release_id": "frognet-research-0.2.0-perch2",
+  "model_family": "FrogNet",
+  "version": "0.2.0",
+  "runtime_slug": "frognet-dev5-field-probe",
+  "candidate_lineage": "FrogNet 0.2.0 Candidate A (frognet-0.2.0-candidate-20261225)",
+  "class_name": "frog_present",
+  "status": "public noncommercial research release; selected spring field candidate; NOT deployed; live FrogNet listener inactive",
+  "deployment_status": "not deployed; live listener remains only pignet-v4-field-probe",
+  "bundle_id": "ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28",
+  "bundle_files": {
+    "model_json_sha256": "e21ba151bc82e18fc84ec8044dc9f37d4262731517b636556f1085cc27769be3",
+    "weights_npz_sha256": "3988dfcf1f7db8b8f68a79a35710951b555549f5c6fea15f7304b9e71a2cc4b1",
+    "nested_inventory_sha256": "13f5e158bf1778fc7172151dd2352e902ec0e936f2c106840e2a2fe5e67ff5a4"
+  },
+  "threshold": 0.9,
+  "threshold_policy": "0.90 selected from local/OOF and open-lane sweep on 2026-12-25; provisional, not calibrated on a prospective field block",
+  "samples": 12794,
+  "positive": 3164,
+  "negative": 9630,
+  "model_C": 100.0,
+  "boost_insect": 1.0,
+  "weighting_contract": "class_x_source_family_x_group_balanced_v1",
+  "local_training_rows": 5676,
+  "local_positive_rows": 2819,
+  "local_negative_rows": 2857,
+  "local_base_positive_rows": 1244,
+  "local_archive_rows": 4432,
+  "local_archive_positive": 1575,
+  "local_archive_insect_negative": 705,
+  "local_archive_other_negative": 2152,
+  "global_inat_train_rows": 240,
+  "global_inat_train_species": 120,
+  "global_inat_val_rows": 60,
+  "global_inat_val_species": 30,
+  "source_summary": [
+    {
+      "dataset": "esc50",
+      "name": "ESC-50",
+      "rows": 1434,
+      "positive": 32,
+      "negative": 1402,
+      "rights_lane": "research_noncommercial",
+      "label_authority": "dataset_category_label"
+    },
+    {
+      "dataset": "regional-inaturalist-anura-2026-07-22",
+      "name": "iNaturalist regional Anura benchmark (2026-07-22 snapshot)",
+      "rows": 73,
+      "positive": 73,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "label_authority": "research_grade_source_taxon_weak_window_label"
+    },
+    {
+      "dataset": "global-inaturalist-anura-20261225",
+      "name": "iNaturalist global Anura training tranche (2026-12-25 snapshot)",
+      "rows": 240,
+      "positive": 240,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "label_authority": "research_grade_source_taxon_weak_window_label"
+    },
+    {
+      "dataset": "insectset459",
+      "name": "InsectSet459",
+      "rows": 1441,
+      "positive": 0,
+      "negative": 1441,
+      "rights_lane": "core_releasable",
+      "label_authority": "source_taxon_weak_frog_absence"
+    },
+    {
+      "dataset": "oxfordshire-pam",
+      "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+      "rows": 1656,
+      "positive": 0,
+      "negative": 1656,
+      "rights_lane": "core_releasable",
+      "label_authority": "site_annotation_weak_frog_absence"
+    },
+    {
+      "dataset": "smartears",
+      "name": "SmartEars poultry respiratory dataset",
+      "rows": 2028,
+      "positive": 0,
+      "negative": 2028,
+      "rights_lane": "core_releasable",
+      "label_authority": "controlled_poultry_recording_frog_absent"
+    },
+    {
+      "dataset": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "rows": 150,
+      "positive": 0,
+      "negative": 150,
+      "rights_lane": "core_releasable",
+      "label_authority": "controlled_poultry_recording_frog_absent"
+    },
+    {
+      "dataset": "laying-hen",
+      "name": "Vocalization Patterns in Laying Hens",
+      "rows": 96,
+      "positive": 0,
+      "negative": 96,
+      "rights_lane": "core_releasable",
+      "label_authority": "controlled_poultry_recording_frog_absent"
+    },
+    {
+      "dataset": "local-frog-base",
+      "name": "Private local acoustic research collection \u2014 base local development rows",
+      "rows": 1244,
+      "positive": 1244,
+      "negative": 0,
+      "rights_lane": "private_local_research",
+      "label_authority": "human_reviewed_local_positive"
+    },
+    {
+      "dataset": "local-archive-positive",
+      "name": "Private local acoustic research collection \u2014 archive frog-positive rows",
+      "rows": 1575,
+      "positive": 1575,
+      "negative": 0,
+      "rights_lane": "private_local_research",
+      "label_authority": "human_reviewed_local_positive"
+    },
+    {
+      "dataset": "local-archive-insect-negative",
+      "name": "Private local acoustic research collection \u2014 insect-present / frog-absent rows",
+      "rows": 705,
+      "positive": 0,
+      "negative": 705,
+      "rights_lane": "private_local_research",
+      "label_authority": "human_reviewed_local_frog_absent_insect_present"
+    },
+    {
+      "dataset": "local-archive-other-negative",
+      "name": "Private local acoustic research collection \u2014 other frog-absent rows",
+      "rows": 2152,
+      "positive": 0,
+      "negative": 2152,
+      "rights_lane": "private_local_research",
+      "label_authority": "human_reviewed_local_frog_absent"
+    }
+  ],
+  "rights": {
+    "research_noncommercial": 1434,
+    "core_releasable": 5684,
+    "private_local_research": 5676
+  },
+  "source_artifact_sha256": "ca53c5369a31f31bf642fc30a9bf1a450ae9157d4df253b0803b12f685a7318e",
+  "source_artifact_public": false,
+  "training_manifest_hash_logical": "frognet-0.2.0-candidate-20261225",
+  "training_manifest_jsonl_sha256": null,
+  "private_manifest_note": "No exact row-level private training manifest was retained for this candidate; the frozen bundle training_manifest_hash is the logical candidate identifier, not a JSONL byte hash. The source joblib remains private.",
+  "safe_bundle_vs_joblib_max_abs_score_diff": 0.0,
+  "caveats": [
+    "Local OOF labels are candidate-enriched and date-grouped, not a random field sample.",
+    "Threshold 0.90 was selected by local and open-lane sweep; no fresh prospective field validation was completed and the model is not deployed.",
+    "Global species-disjoint held-out recall is based on two recordings per species; iNaturalist labels are weak source-taxon labels.",
+    "Open InsectSet459 FPR is 1.0% validation / 0.8% test at 0.90; local insect-only FPR is 1.22% (6/491).",
+    "Local frog-positive/no-insect recall is 94.0% at 0.90 vs 99.8% for dev4 at 0.95."
+  ]
+}

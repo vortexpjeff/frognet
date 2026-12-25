@@ -43,9 +43,9 @@ def test_root_inventory_is_complete() -> None:
 
 def test_active_bundle_identity_and_feature_contract() -> None:
     bundle = load_bundle(ROOT / 'bundle')
-    assert bundle.bundle_id == 'db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8'
+    assert bundle.bundle_id == 'ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28'
     assert bundle.class_name == 'frog_present'
-    assert bundle.threshold == 0.95
+    assert bundle.threshold == 0.90
     assert bundle.feature_dimension == 1536
     assert bundle.metadata['perch_model_tree_sha256'] == '3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff'
     raw, score = score_embedding(bundle, np.zeros(1536, dtype=np.float64))
@@ -59,10 +59,10 @@ def test_repository_boundary_and_cards() -> None:
     assert metadata['feature_backbone'] == 'Google Perch 2'
     assert metadata['feature_dimension'] == 1536
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
-    assert mirror['hub_repository'] == 'TheVortexProject/frognet-research-0.1.0-perch2'
-    assert mirror['hub_commit'] == 'da895054b65a5de41b6642dc840ee5447496ee8b'
-    assert mirror['verified_bundle_id'] == 'db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8'
-    assert mirror['hub_readme_sha256'] == 'a24b565f54ae980fa65fdfed91567a91422338df543ac9f7242ef2377bd38d06'
+    assert mirror['hub_repository'] == 'TheVortexProject/frognet-research-0.2.0-perch2'
+    assert mirror['hub_commit'] == 'b7c7c515a79061af57ba18c8d95d05a773441ace'
+    assert mirror['verified_bundle_id'] == 'ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28'
+    assert mirror['hub_readme_sha256'] == '26cdaf723cad85722790e598e90217f97b79fb4edc806de1162d5ce69f2b59c6'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']
     assert (ROOT / 'README.md').read_bytes() == (ROOT / 'MODEL_CARD.md').read_bytes()
     text = '\n'.join(
