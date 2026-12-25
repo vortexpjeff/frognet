@@ -14,6 +14,8 @@ tags:
 
 # FrogNet Research 0.2.0 — Perch 2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640378.svg)](https://doi.org/10.5281/zenodo.25640378)
+
 A provenance-locked binary `frog_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings.
 
 > **Status: public noncommercial research artifact; selected spring field candidate with review threshold `0.90` locked in the bundle; NOT deployed.** The live FrogNet listener is inactive; the only active listener head remains PigNet V4 (`pignet-v4-field-probe`). This is not a species classifier, a calibrated probability model, or evidence of ecological occurrence without human review. The prior `frognet-research-0.1.0-perch2` release remains an immutable historical artifact.
@@ -201,6 +203,10 @@ No source audio is redistributed. No coordinates, private paths, uploader identi
 Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
 ## Suggested citation
+
+**Concept DOI:** [10.5281/zenodo.25640378](https://doi.org/10.5281/zenodo.25640378)  
+**Version DOI:** [10.5281/zenodo.25640379](https://doi.org/10.5281/zenodo.25640379)  
+**Zenodo record:** <https://zenodo.org/record/25640379>
 
 The Vortex Project (2026). *FrogNet Research 0.2.0 — Perch 2: frozen Perch 2 frog-presence specialist head, selected spring candidate* [Model]. Hugging Face. https://huggingface.co/TheVortexProject/frognet-research-0.2.0-perch2
 
